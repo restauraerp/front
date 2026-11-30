@@ -11,8 +11,8 @@ const poppins = Poppins({ subsets: ['latin'], weight: ['500', '600'], variable: 
 const hindSiliguri = Hind_Siliguri({ subsets: ['bengali'], weight: ['400', '500'], variable: '--font-hind-siliguri' });
 
 export const metadata: Metadata = {
-  title: 'RestoraERP | Premium Restaurant Management',
-  description: 'Manage your restaurant operations efficiently with RestoraERP.',
+  title: 'RestauraERP | Premium Restaurant Management',
+  description: 'Manage your restaurant operations efficiently with RestauraERP.',
   robots: {
     index: false,
     follow: false,

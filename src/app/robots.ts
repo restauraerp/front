@@ -13,7 +13,7 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
         // Allow crawling so search engines can read the noindex directive
         // and de-index the demo site from Google search results.
         allow: '/',
-        disallow: ['/admin/', '/api/', '/_next/'],
+        disallow: ['/admin/', '/dashboard', '/dashboard/', '/api/', '/_next/'],
       },
     };
   }
@@ -22,7 +22,7 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
     rules: {
       userAgent: '*',
       allow: '/',
-      disallow: ['/admin/', '/api/', '/_next/'],
+      disallow: ['/admin/', '/dashboard', '/dashboard/', '/api/', '/_next/'],
     },
   };
 }
