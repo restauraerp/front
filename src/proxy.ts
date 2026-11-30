@@ -98,7 +98,10 @@ export async function proxy(request: NextRequest) {
   }
 
   const token = request.cookies.get('token')?.value;
-  const isAdminRoute = request.nextUrl.pathname.startsWith('/admin');
+  const isAdminRoute =
+    request.nextUrl.pathname.startsWith('/admin') ||
+    request.nextUrl.pathname === '/dashboard' ||
+    request.nextUrl.pathname.startsWith('/dashboard/');
   // /login/one-time must run even when the user already has a token: it is the
   // credential exchange for a new trial account, and a demo visitor still holds
   // the demo token. Treating it as a generic auth page and bouncing them to
